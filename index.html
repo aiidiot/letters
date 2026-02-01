@@ -4,10 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Robert Kędzierski - Letters</title>
+    <meta name="description" content="Robert Kędzierski - dziennikarz ekonomiczny, money.pl, Wirtualna Polska">
     <style>
+        * {
+            box-sizing: border-box;
+        }
         body {
             font-family: 'Georgia', 'Times New Roman', Times, serif;
-            line-height: 1.6;
+            line-height: 1.7;
             margin: 0;
             padding: 0;
             background: #f4f4f4;
@@ -23,17 +27,16 @@
             width: 100%;
             margin: 20px;
             background: #fff;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
         }
         .main-content {
             padding: 40px;
             flex-grow: 1;
         }
         .sidebar {
-            width: 400px;
+            width: 380px;
             flex-shrink: 0;
             background: #333;
-            color: #fff;
             position: relative;
         }
         .large-image {
@@ -47,64 +50,75 @@
             margin-bottom: 40px;
         }
         .logo {
-            font-size: 3em;
+            font-size: 2.8em;
             letter-spacing: 5px;
             text-transform: uppercase;
             margin: 0;
         }
         .subtitle {
-            font-size: 1.5em;
+            font-size: 1.4em;
             margin-top: 10px;
             font-weight: normal;
+            color: #555;
         }
         .portrait {
-            width: 100px;
-            height: 100px;
+            width: 120px;
+            height: 120px;
             border-radius: 50%;
             display: block;
-            margin: 0 auto 20px;
+            margin: 0 auto 25px;
+            object-fit: cover;
+            border: 3px solid #333;
         }
         section {
-            margin-bottom: 30px;
+            margin-bottom: 35px;
         }
         h2 {
-            font-size: 1.8em;
+            font-size: 1.6em;
             border-bottom: 2px solid #333;
             padding-bottom: 10px;
             margin-bottom: 20px;
         }
-        ul {
-            list-style: none;
-            padding: 0;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .form-group {
+        p {
             margin-bottom: 15px;
         }
-        label {
-            display: block;
-            margin-bottom: 5px;
+        .links {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
         }
-        input, textarea {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid #ccc;
-            box-sizing: border-box;
-        }
-        button {
+        .links a {
             display: inline-block;
-            background: #333;
-            color: #fff;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-            font-size: 1em;
-            text-transform: uppercase;
+            margin-right: 20px;
+            margin-bottom: 10px;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
         }
-        button:hover {
-            background: #555;
+        .links a:hover {
+            color: #0077b5;
+        }
+        .contact-info {
+            background: #f9f9f9;
+            padding: 20px;
+            border-left: 4px solid #333;
+            margin-top: 20px;
+        }
+        .contact-info a {
+            color: #333;
+            font-weight: bold;
+        }
+        .contact-info a:hover {
+            color: #0077b5;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            font-size: 0.9em;
+            color: #777;
         }
         @media (max-width: 768px) {
             .container {
@@ -114,48 +128,59 @@
                 width: 100%;
                 height: 300px;
             }
+            .main-content {
+                padding: 25px;
+            }
+            .logo {
+                font-size: 2em;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="sidebar">
-            <img src="https://via.placeholder.com/400x600.png?text=Duże+zdjęcie+(B%26W)" alt="Zdjęcie główne" class="large-image">
+            <img src="man-relaxing-in-his-home-office-and-writing-in-a-diary-picjumbo-com.jpg" alt="Letters" class="large-image">
         </div>
         <div class="main-content">
             <header>
                 <h1 class="logo">Letters</h1>
-                <p class="subtitle">Robert Kędzierski</p>
+                <p class="subtitle">media & projekty</p>
             </header>
 
             <section id="o-mnie">
-                <img src="https://via.placeholder.com/100.png?text=Portret" alt="Robert Kędzierski" class="portrait">
+                <h2>O mnie</h2>
+                <img src="1767637055045.jpeg" alt="Robert Kędzierski" class="portrait">
                 <p>
-                    Dziennikarz z dwudziestoletnim doświadczeniem. Obecnie związany z <strong>money.pl (Wirtualna Polska)</strong>. Wcześniej publikowałem na łamach <strong>Gazeta.pl (Agora)</strong> oraz <strong>Domiporta.pl</strong>. 
+                    Jestem <strong>dziennikarzem z 16-letnim doświadczeniem</strong>. Obecnie pracuję dla <strong>money.pl</strong> (Wirtualna Polska). Wcześniej publikowałem w Gazeta.pl (Agora) oraz Domiporta.pl.
                 </p>
                 <p>
-                    Specjalizuję się w tematach związanych z makroekonomią, polityką społeczną oraz wpływem sztucznej inteligencji na gospodarkę i społeczeństwo.
+                    Specjalizuję się w <strong>makroekonomii</strong>, <strong>motoryzacji</strong> oraz <strong>sztucznej inteligencji</strong>.
+                </p>
+                <div class="links">
+                    <a href="https://www.linkedin.com/in/robertkedzierski" target="_blank">LinkedIn</a>
+                    <a href="https://www.money.pl/archiwum/autor/robert-kedzierski,6936822494796416.html" target="_blank">Moje artykuły w money.pl</a>
+                </div>
+            </section>
+
+            <section id="projekty">
+                <h2>Projekty</h2>
+                <p>
+                    <strong><a href="https://zipzapic.com" target="_blank" style="color: #333;">ZipZapic.com</a></strong> — aplikacja do tworzenia fotomontaży dla portali informacyjnych, blogów i mediów społecznościowych.
                 </p>
             </section>
 
             <section id="kontakt">
                 <h2>Kontakt</h2>
-                <form action="mailto:twoj-email@example.com" method="post" enctype="text/plain">
-                    <div class="form-group">
-                        <label for="name">Imię i nazwisko</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Wiadomość</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit">Wyślij</button>
-                </form>
+                <div class="contact-info">
+                    <p style="margin-bottom: 10px;"><strong>Email:</strong> <a href="mailto:hello@zipzapic.com">hello@zipzapic.com</a></p>
+                    <p style="margin-bottom: 0;"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/robertkedzierski" target="_blank">linkedin.com/in/robertkedzierski</a></p>
+                </div>
             </section>
+
+            <footer>
+                Letters Robert Kędzierski · letters.pl
+            </footer>
         </div>
     </div>
 </body>
